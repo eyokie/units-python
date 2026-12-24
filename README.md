@@ -10,8 +10,8 @@ currency updater needs anything else.
 
 ## Getting started
 
-    git clone <repository-url>
-    cd <repository-folder>
+    git clone https://github.com/YokieNuclear/units-python.git
+    cd units-python
 
     python3 units.py                      # interactive
     python3 units.py '6 ft' m             # one conversion
