@@ -1,0 +1,3 @@
+# units.py needs only the Python standard library.
+# This is needed only by the optional currency updater, units_cur.py:
+requests
